@@ -20,7 +20,7 @@ DATASETS = {
         "positive_labels": {"tested_positive", "1", "pos"},
         "immutable": ["age", "preg", "pedi"],
         # Allowed direction of change: -1 = may only decrease, +1 = may only increase.
-        "direction": {"plas": -1, "pres": -1, "mass": -1},
+        "direction": {"plas": -1, "pres": -1, "mass": -1,"skin": -1},
         "labels": {
             "preg": "Pregnancies",
             "plas": "Glucose (mg/dL)",
