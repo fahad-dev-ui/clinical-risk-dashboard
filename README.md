@@ -43,6 +43,7 @@ opens at http://localhost:8501.
 This research-oriented software prototype was developed, implemented, reviewed, and tested by Fahad Ahmed, who is responsible for its technical development, publication, maintenance, and continued improvement.
 
 The project represents an ongoing research initiative focused on advancing explainable artificial intelligence (XAI) and predictive analytics for healthcare applications, with particular emphasis on clinical decision support, model interpretability, and counterfactual explanations under clinically relevant constraints.
+The counterfactual explanations use the clinexplain package by Fahad Ahmed.Fahad Ahmed then constrained skin-fold thickness to decrease only, so counterfactuals stay clinically plausible.
 
 ### Research Objectives and Future Development
 
